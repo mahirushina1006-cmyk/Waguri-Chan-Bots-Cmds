@@ -12,7 +12,7 @@ module.exports = {
     countDown: 5,
     role: 0,
     shortDescription: "Generate a futuristic neon birthday card with glowing crown & custom wish",
-    category: "fun",
+    category: "love",
     guide: {
       en: "{pn} @mention or reply to a message"
     }
